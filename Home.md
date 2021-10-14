@@ -1,0 +1,10 @@
+Welcome to the Memory_2.0 wiki!
+
+## Wireframe
+![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/898269584220635176/Memory_Wireframe.png)
+
+## Diagrama
+![Diagrama](https://cdn.discordapp.com/attachments/898199804948123738/898269802609659914/Memory_DiagramaFlux.png)
+
+## Paleta de colors
+![Paleta](https://cdn.discordapp.com/attachments/898199804948123738/898220724064493637/unknown.png)
