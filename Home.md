@@ -6,5 +6,5 @@ Welcome to the Memory_2.0 wiki!
 ## Diagrama
 ![Diagrama](https://cdn.discordapp.com/attachments/898199804948123738/898269802609659914/Memory_DiagramaFlux.png)
 
-## Paleta de colors
+## Paleta de colores
 ![Paleta](https://cdn.discordapp.com/attachments/898199804948123738/898220724064493637/unknown.png)
