@@ -4,7 +4,7 @@ Welcome to the Memory_2.0 wiki!
 - Paleta de colores
 
 ## Wireframe
-![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/898269584220635176/Memory_Wireframe.png)
+![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/903019427681931294/unknown.png)
 
 ## Diagrama
 ![Diagrama](https://cdn.discordapp.com/attachments/898199804948123738/898269802609659914/Memory_DiagramaFlux.png)
