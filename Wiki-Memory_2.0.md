@@ -1,8 +1,4 @@
-Welcome to the Memory_2.0 wiki!
-- Wireframe
-- Diagrama
-- Paleta de colores
-
+# Welcome to the Memory_2.0 wiki!
 ## Wireframe
 ![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/903019427681931294/unknown.png)
 
