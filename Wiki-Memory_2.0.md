@@ -10,4 +10,4 @@
 
 ## Algorisme
 
-formula=((Tiempo Restante X 100)%(Tiempo Total /2))-(Intentos* Nivel)
+formula=((Tiempo Restante X 100)%(Tiempo Total /2))-(Intentos X Nivel)
