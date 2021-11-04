@@ -1,6 +1,6 @@
 # Welcome to the Memory_2.0 wiki!
 ## Wireframe
-![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/903019427681931294/unknown.png)
+![Wireframe](https://cdn.discordapp.com/attachments/898199804948123738/905778807804395540/unknown.png)
 
 ## Diagrama
 ![Diagrama](https://cdn.discordapp.com/attachments/898199804948123738/898269802609659914/Memory_DiagramaFlux.png)
