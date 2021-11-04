@@ -8,6 +8,6 @@
 ## Paleta de colores
 ![Paleta](https://media.discordapp.net/attachments/898199804948123738/900423974066987069/paletaColores.png)
 
-## Algorisme
+## Algoritmo
 
-formula=((Tiempo Restante X 100)%(Tiempo Total /2))-(Intentos X Nivel)
+Fórmula=((Tiempo Restante X 100)/(Tiempo Total / 2))-(Intentos X Nivel)
